@@ -1,267 +1,319 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Professional frontend portfolio for Sokyi Koy, showcasing web development, UI design, and responsive website projects." />
-    <title>Sokyi Koy | Front End Developer</title>
+    <meta name="description" content="Portfolio of Sokyi Koy, a front-end developer in Phnom Penh, Cambodia, building clean, responsive websites with HTML, CSS, and SASS." />
+    <title>Sokyi Koy — Front-End Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header class="site-header">
-      <div class="container header-inner">
+      <div class="wrap header-row">
         <a href="#home" class="brand">Sokyi Koy</a>
-
+ 
         <nav class="main-nav" id="mainNav" aria-label="Main navigation">
           <ul>
-            <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#work">Projects</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#resume">Resume</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
-
+ 
         <div class="nav-actions">
-          <a href="#contact" class="btn btn-ghost">Hire Me</a>
+          <a href="./Sokyi_Koy_CV.pdf" class="nav-cv" download>Download CV</a>
           <button class="hamburger" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span>
           </button>
         </div>
       </div>
     </header>
-
+ 
     <main>
       <section class="hero" id="home">
-        <div class="container hero-grid">
+        <div class="wrap hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">Front End Developer</p>
-            <h1>I build <span>clean</span> digital experiences.</h1>
-            <p class="lead">
-              I’m Sokyi Koy, a front-end developer focused on creating responsive, modern, and user-friendly websites that help businesses look more professional online.
+            <p class="kicker">Front-end developer, Phnom Penh</p>
+            <h1>I build clean digital experiences for real businesses.</h1>
+            <p class="lede">
+              First-year IT student at Passerelles Numériques Cambodia, focused on writing
+              structured HTML, considered CSS, and layouts that hold up on any screen.
             </p>
-
-            <div class="cta-row">
-              <a href="#work" class="btn btn-primary">View My Work</a>
-              <a href="#about" class="btn btn-secondary">Why Hire Me</a>
+ 
+            <div class="hero-cta">
+              <a href="#work" class="btn btn-solid">See my work</a>
+              <a href="./Sokyi_Koy_CV.pdf" class="btn btn-outline" download>Download CV</a>
             </div>
-
-            <div class="hero-stats" aria-label="Professional highlights">
-              <div class="stat-pill"><strong>Responsive</strong><span>Design</span></div>
-              <div class="stat-pill"><strong>UI/UX</strong><span>Focused</span></div>
-              <div class="stat-pill"><strong>HTML</strong><span>CSS • SASS</span></div>
-            </div>
-
-            <ul class="mini-contact">
-              <li><strong>Email</strong> <a href="mailto:sokyi.koy@fellow.passerellesnumeriques.org">sokyi.koy@fellow.passerellesnumeriques.org</a></li>
-              <li><strong>Phone</strong> <a href="tel:+855967969654">0967969654</a></li>
+ 
+            <ul class="hero-facts">
+              <li>Phnom Penh, Cambodia</li>
+              <li>PNC — Information Technology</li>
+              <li>Open for internship &amp; freelance</li>
+              <li><a href="mailto:sokyi.koy@fellow.passerellesnumeriques.org">Email me</a></li>
             </ul>
           </div>
-
-          <div class="hero-visual">
-            <div class="image-frame">
-              <img src="./sokyi.jpg" alt="Sokyi Koy portrait" />
+ 
+          <div class="hero-portrait">
+            <div class="portrait-frame">
+              <img src="./sokyi.jpg" alt="Portrait of Sokyi Koy" />
             </div>
-            <div class="floating-badge">Fast • Clean • Modern</div>
           </div>
         </div>
       </section>
-
-      <section class="about container" id="about">
-        <div class="section-heading">
-          <p class="section-tag">About</p>
-          <h2>Professional, creative, and ready to build for real business needs.</h2>
-        </div>
-
-        <div class="about-card">
-          <p>
-            Hello, my name is <strong>Sokyi Koy</strong>. I am a first-year Information Technology
-            student at Passerelles Numériques Cambodia, and I am passionate about building elegant,
-            fast, and user-centered websites. I enjoy turning ideas into modern interfaces that feel
-            polished, trustworthy, and easy to use. I am currently improving my skills in HTML, CSS,
-            SASS, and web design while learning how to create experiences that help brands stand out.
-          </p>
-
-          <ul class="about-list">
-            <li><span>School</span> Passerelles Numériques Cambodia (PNC)</li>
-            <li><span>Field</span> Information Technology</li>
-            <li><span>English</span> Level B2</li>
-            <li><span>Location</span> Phnom Penh, Cambodia</li>
-            <li><span>Availability</span> Open for internship and freelance work</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="skills container" id="skills">
-        <div class="section-heading center">
-          <p class="section-tag">Skills</p>
-          <h2>What I bring to a team</h2>
-        </div>
-
-        <div class="skills-grid">
-          <article class="skill-card">
-            <div class="skill-icon">🧩</div>
-            <h3>HTML</h3>
-            <p>Solid structure and semantic markup for professional websites.</p>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-icon">🎨</div>
-            <h3>CSS</h3>
-            <p>Modern layouts, responsive design, and polished visual quality.</p>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-icon">⚙️</div>
-            <h3>SASS</h3>
-            <p>Efficient styling systems that stay clean and scalable.</p>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-icon">🖥️</div>
-            <h3>Web Design</h3>
-            <p>Interfaces that feel premium, clear, and easy to navigate.</p>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-icon">🔗</div>
-            <h3>GitHub</h3>
-            <p>Version control and project organization for real-world work.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="journey container" id="journey">
-        <div class="section-heading center">
-          <p class="section-tag">Journey</p>
-          <h2>My growth path</h2>
-        </div>
-
-        <div class="journey-grid">
-          <div class="journey-card">
-            <span class="journey-year">2026</span>
-            <p>Started building a strong foundation in IT and frontend development.</p>
+ 
+      <section class="about band" id="about">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>About</h2>
+            <p class="lede">Where I'm learning, and what I'm building toward.</p>
           </div>
-
-          <div class="journey-card">
-            <span class="journey-year">Learning</span>
-            <p>Focused on HTML, CSS, and SASS while designing responsive pages.</p>
-          </div>
-
-          <div class="journey-card">
-            <span class="journey-year">Projects</span>
-            <p>Created practical interfaces and portfolio work to strengthen my skills.</p>
-          </div>
-
-          <div class="journey-card">
-            <span class="journey-year">Potential</span>
-            <p>Ready to contribute to a company with clean design and strong frontend thinking.</p>
+ 
+          <div class="about-grid">
+            <div class="about-copy">
+              <p>
+                I'm Sokyi Koy, a first-year Information Technology student at Passerelles
+                Numériques Cambodia. I'm drawn to the front end because it's where structure
+                meets judgment — a page has to be built correctly and has to feel right to use.
+              </p>
+              <p>
+                Right now I'm deepening my HTML, CSS, and SASS, and using GitHub to keep every
+                project organized and versioned the way a team would expect.
+              </p>
+            </div>
+ 
+            <ul class="about-facts">
+              <li><span>School</span><span>Passerelles Numériques Cambodia</span></li>
+              <li><span>Field</span><span>Information Technology</span></li>
+              <li><span>English</span><span>Level B2</span></li>
+              <li><span>Location</span><span>Phnom Penh, Cambodia</span></li>
+              <li><span>Availability</span><span>Internship &amp; freelance</span></li>
+            </ul>
           </div>
         </div>
       </section>
-
-      <section class="projects container" id="work">
-        <div class="section-heading center">
-          <p class="section-tag">Projects</p>
-          <h2>Selected work</h2>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-image">
-              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Portfolio project preview" />
+ 
+      <section class="skills band" id="skills">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Skills</h2>
+            <p class="lede">The tools I use and how I actually use them.</p>
+          </div>
+ 
+          <div class="skills-list">
+            <div class="skill-row">
+              <h3>HTML</h3>
+              <p>Semantic, well-structured markup that holds up to real content, not just placeholder text.</p>
             </div>
-            <div class="project-content">
-              <h3>Personal Portfolio</h3>
-              <p>A polished portfolio designed to showcase skills, personality, and value clearly.</p>
-              <div class="project-meta">HTML • CSS • SASS • GitHub</div>
-              <a href="#" class="btn btn-small">View Project</a>
+            <div class="skill-row">
+              <h3>CSS</h3>
+              <p>Responsive layouts built with intent — grid and flexbox chosen for what each layout needs.</p>
             </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image">
-              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Student management project preview" />
+            <div class="skill-row">
+              <h3>SASS</h3>
+              <p>Variables, nesting, and partials kept organized so a stylesheet stays maintainable as it grows.</p>
             </div>
-            <div class="project-content">
-              <h3>Student Management System</h3>
-              <p>A structured dashboard concept focused on usability and clean information flow.</p>
-              <div class="project-meta">HTML • CSS • GitHub</div>
-              <a href="#" class="btn btn-small">View Project</a>
+            <div class="skill-row">
+              <h3>Web design</h3>
+              <p>Interfaces judged on clarity first — spacing, hierarchy, and type before decoration.</p>
             </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image">
-              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Web design project preview" />
+            <div class="skill-row">
+              <h3>GitHub</h3>
+              <p>Commits, branches, and READMEs kept clean enough for someone else to pick up the project.</p>
             </div>
-            <div class="project-content">
-              <h3>Web Design Project</h3>
-              <p>A design-focused project built around layout balance, typography, and modern styling.</p>
-              <div class="project-meta">HTML • CSS • SASS</div>
-              <a href="#" class="btn btn-small">View Project</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image">
-              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Responsive website preview" />
-            </div>
-            <div class="project-content">
-              <h3>Responsive Website</h3>
-              <p>A mobile-friendly website approach designed to adapt smoothly across devices.</p>
-              <div class="project-meta">HTML • CSS • SASS</div>
-              <a href="#" class="btn btn-small">View Project</a>
-            </div>
-          </article>
+          </div>
         </div>
       </section>
-
-      <section class="contact container" id="contact">
-        <div class="contact-card">
-          <div class="section-heading left">
-            <p class="section-tag">Contact</p>
-            <h2>Let’s build something impressive.</h2>
+ 
+      <section class="journey band" id="journey">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Journey</h2>
+            <p class="lede">How this year has gone so far.</p>
           </div>
-
-          <p>
-            I’m open to opportunities where I can contribute with clean design, strong frontend skills,
-            and a genuine interest in building quality digital experiences.
-          </p>
-
-          <ul class="contact-list">
-            <li><strong>Email</strong> <a href="mailto:sokyi.koy@fellow.passerellesnumeriques.org">sokyi.koy@fellow.passerellesnumeriques.org</a></li>
-            <li><strong>Phone</strong> <a href="tel:+855967969654">0967969654</a></li>
-            <li><strong>Location</strong> Phnom Penh, Cambodia</li>
-            <li><strong>Facebook</strong> <a href="https://www.facebook.com/share/1ExHnJKTz3/?mibextid=wwXIfr" target="_blank" rel="noopener">Sok yi</a></li>
-            <li><strong>GitHub</strong> <a href="https://github.com/sokyikoy627-netizen/git-lesson2027B" target="_blank" rel="noopener">GitHub</a></li>
-            <li><strong>Available</strong> Internship, freelance, and junior frontend roles</li>
-          </ul>
-
-          <div class="cta-row">
-            <a class="btn btn-primary" href="mailto:sokyi.koy@fellow.passerellesnumeriques.org">Send Email</a>
-            <a class="btn btn-secondary" href="https://github.com/sokyikoy627-netizen/git-lesson2027B" target="_blank" rel="noopener">GitHub</a>
+ 
+          <div class="journey-list">
+            <div class="journey-row">
+              <div class="journey-num">01</div>
+              <div class="journey-body">
+                <h3>2026 — Getting started</h3>
+                <p>Began building a foundation in IT and front-end development at PNC.</p>
+              </div>
+            </div>
+            <div class="journey-row">
+              <div class="journey-num">02</div>
+              <div class="journey-body">
+                <h3>Learning the fundamentals</h3>
+                <p>Worked through HTML, CSS, and SASS while designing responsive page layouts.</p>
+              </div>
+            </div>
+            <div class="journey-row">
+              <div class="journey-num">03</div>
+              <div class="journey-body">
+                <h3>Building real projects</h3>
+                <p>Turned coursework into practical interfaces and portfolio work on GitHub.</p>
+              </div>
+            </div>
+            <div class="journey-row">
+              <div class="journey-num">04</div>
+              <div class="journey-body">
+                <h3>Next</h3>
+                <p>Aiming for an internship where I can contribute to a real front-end codebase.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+ 
+      <section class="projects band" id="work">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Selected work</h2>
+            <p class="lede">Coursework and personal projects.</p>
+          </div>
+ 
+          <div class="projects-list">
+            <article class="project-row">
+              <div class="project-info">
+                <h3>Personal Portfolio</h3>
+                <p>This site — a responsive portfolio built to show my skills, background, and projects clearly.</p>
+                <div class="project-stack">HTML · CSS · SASS · GitHub</div>
+                <a href="https://github.com/sokyikoy627-netizen/Sokyi-frontend" target="_blank" rel="noopener" class="project-link">View repository</a>
+              </div>
+              <div class="project-thumb">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80" alt="" />
+              </div>
+            </article>
+ 
+            <article class="project-row">
+              <div class="project-info">
+                <h3>Student Management System</h3>
+                <p>A concept dashboard for managing student records, focused on clear information flow.</p>
+                <div class="project-stack">HTML · CSS · GitHub</div>
+                <span class="project-status">Coursework project</span>
+              </div>
+              <div class="project-thumb">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="" />
+              </div>
+            </article>
+ 
+            <article class="project-row">
+              <div class="project-info">
+                <h3>Web Design Project</h3>
+                <p>A layout-focused exercise in typography, spacing, and visual balance.</p>
+                <div class="project-stack">HTML · CSS · SASS</div>
+                <span class="project-status">Coursework project</span>
+              </div>
+              <div class="project-thumb">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=600&q=80" alt="" />
+              </div>
+            </article>
+ 
+            <article class="project-row">
+              <div class="project-info">
+                <h3>Responsive Website</h3>
+                <p>A mobile-first build designed to adapt smoothly from phone to desktop.</p>
+                <div class="project-stack">HTML · CSS · SASS</div>
+                <span class="project-status">Coursework project</span>
+              </div>
+              <div class="project-thumb">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="" />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+ 
+      <section class="resume band" id="resume">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Resume</h2>
+            <p class="lede">The short version — full CV is one click away.</p>
+          </div>
+ 
+          <div class="resume-panel">
+            <div class="resume-top">
+              <div>
+                <h3>Sokyi Koy</h3>
+                <p>Front-end developer — Phnom Penh, Cambodia</p>
+              </div>
+              <a href="./Sokyi_Koy_CV.pdf" class="btn btn-outline" download>Download PDF</a>
+            </div>
+ 
+            <div class="resume-grid">
+              <div class="resume-block">
+                <h4>Education</h4>
+                <p>Information Technology<br />Passerelles Numériques Cambodia<br />2026 – Present</p>
+              </div>
+              <div class="resume-block">
+                <h4>Skills</h4>
+                <ul>
+                  <li>HTML &amp; CSS</li>
+                  <li>SASS</li>
+                  <li>Web Design</li>
+                  <li>GitHub</li>
+                </ul>
+              </div>
+              <div class="resume-block">
+                <h4>Languages</h4>
+                <ul>
+                  <li>Khmer — Native</li>
+                  <li>English — B2</li>
+                </ul>
+              </div>
+              <div class="resume-block">
+                <h4>Availability</h4>
+                <p>Open for internship, freelance, and junior front-end roles.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+ 
+      <section class="contact band" id="contact">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Let's talk</h2>
+            <p class="lede">Open to internships, freelance work, and junior front-end roles.</p>
+          </div>
+ 
+          <div class="contact-grid">
+            <ul class="contact-list">
+              <li><span>Email</span><a href="mailto:sokyi.koy@fellow.passerellesnumeriques.org">sokyi.koy@fellow.passerellesnumeriques.org</a></li>
+              <li><span>Phone</span><a href="tel:+855967969654">096 796 9654</a></li>
+              <li><span>Location</span><span>Phnom Penh, Cambodia</span></li>
+              <li><span>GitHub</span><a href="https://github.com/sokyikoy627-netizen" target="_blank" rel="noopener">sokyikoy627-netizen</a></li>
+              <li><span>Facebook</span><a href="https://www.facebook.com/share/1ExHnJKTz3/?mibextid=wwXIfr" target="_blank" rel="noopener">Sok yi</a></li>
+            </ul>
+ 
+            <div class="contact-cta">
+              <p class="lede">Ready to build something impressive together?</p>
+              <div class="btn-row">
+                <a class="btn btn-on-dark" href="mailto:sokyi.koy@fellow.passerellesnumeriques.org">Send an email</a>
+                <a class="btn btn-on-dark" href="./Sokyi_Koy_CV.pdf" download>Download CV</a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
     </main>
-
+ 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>© 2026 Sokyi Koy. All Rights Reserved.</p>
+      <div class="wrap footer-row">
+        <p>© 2026 Sokyi Koy. All rights reserved.</p>
         <div class="footer-links">
-          <a href="https://www.facebook.com/share/1ExHnJKTz3/?mibextid=wwXIfr" target="_blank" rel="noopener">Sok yi</a>
-          <a href="https://github.com/sokyikoy627-netizen/git-lesson2027B" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/sokyikoy627-netizen" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.facebook.com/share/1ExHnJKTz3/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
           <a href="mailto:sokyi.koy@fellow.passerellesnumeriques.org">Email</a>
         </div>
       </div>
     </footer>
-
+ 
     <script src="script.js"></script>
   </body>
 </html>
